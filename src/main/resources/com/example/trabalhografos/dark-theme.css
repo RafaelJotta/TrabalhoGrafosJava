@@ -1,0 +1,106 @@
+/* Tema Escuro Básico - inspirado no "Nord" */
+
+/* Fundo principal da janela */
+.root {
+    -fx-base: #3B4252; /* Azul-acinzentado escuro */
+    -fx-background: #2E3440; /* Fundo mais escuro */
+    -fx-control-inner-background: #4C566A; /* Fundo interno de inputs */
+    -fx-control-inner-background-alt: -fx-control-inner-background;
+
+    -fx-text-base-color: #ECEFF4; /* Cor de texto principal (quase branco) */
+    -fx-text-background-color: #ECEFF4;
+    -fx-text-fill: #ECEFF4;
+
+    -fx-accent: #88C0D0; /* Azul claro (cor de destaque) */
+    -fx-focus-color: #88C0D0;
+    -fx-faint-focus-color: #88c0d022;
+}
+
+/* --- TEXTOS --- */
+.label {
+    -fx-text-fill: -fx-text-base-color;
+}
+
+.label .text {
+    -fx-fill: -fx-text-base-color;
+}
+
+/* --- BOTÕES --- */
+.button {
+    -fx-background-color: #4C566A; /* Fundo do botão */
+    -fx-text-fill: -fx-text-base-color;
+    -fx-background-radius: 4;
+}
+.button:hover {
+    -fx-background-color: #5E81AC; /* Azul mais claro ao passar o mouse */
+}
+.button:pressed {
+    -fx-background-color: #81A1C1;
+}
+
+/* Botão de "Sucesso" (Carregar Grafo) */
+.button.btn-success {
+    -fx-background-color: #A3BE8C; /* Verde */
+    -fx-text-fill: #2E3440; /* Texto escuro para contrastar com verde */
+}
+.button.btn-success:hover {
+    -fx-background-color: #b1ca9b;
+}
+
+/* Botão "Primário" (Selecionar Arquivo) */
+.button.btn-primary {
+    -fx-background-color: #5E81AC; /* Azul */
+    -fx-text-fill: #ECEFF4;
+}
+.button.btn-primary:hover {
+    -fx-background-color: #7092c3;
+}
+
+/* Botão "Info" (Executar) */
+.button.btn-info {
+    -fx-background-color: #88C0D0; /* Azul gelo */
+    -fx-text-fill: #2E3440;
+}
+.button.btn-info:hover {
+    -fx-background-color: #a0d3e2;
+}
+
+/* --- COMBOBOX (Menus) --- */
+.combo-box .list-cell {
+    -fx-background-color: #3B4252;
+    -fx-text-fill: -fx-text-base-color;
+}
+.combo-box .list-cell:hover {
+    -fx-background-color: #5E81AC;
+}
+.combo-box .list-cell:filled:selected {
+    -fx-background-color: #5E81AC;
+}
+.combo-box-popup .list-view {
+    -fx-background-color: #3B4252;
+    -fx-border-color: #4C566A;
+}
+
+/* --- ÁREA DE TEXTO (Resultados) --- */
+.text-area {
+    -fx-background-color: #3B4252;
+    -fx-text-fill: #ECEFF4;
+}
+.text-area .content {
+    -fx-background-color: #3B4252;
+}
+
+/* --- CAMPO DE TEXTO (Vértice Inicial/Final) --- */
+.text-field {
+    -fx-background-color: #3B4252;
+    -fx-text-fill: #ECEFF4;
+    -fx-highlight-fill: #88C0D0;
+    -fx-highlight-text-fill: #2E3440;
+}
+
+/* --- SEPARADOR --- */
+.separator .line {
+    -fx-border-color: #4C566A;
+    -fx-border-style: solid;
+    -fx-border-width: 1 0 0 0;
+}

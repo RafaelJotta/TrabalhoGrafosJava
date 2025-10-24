@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" spacing="10.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.trabalhografos.MainController">
+    <children>
+        <Label text="Análise de Algoritmos em Grafos">
+            <font>
+                <Font name="System Bold" size="24.0" />
+            </font>
+        </Label>
+        <Separator prefWidth="200.0" />
+        <VBox prefWidth="100.0" spacing="15.0" VBox.vgrow="NEVER">
+            <children>
+                <HBox alignment="CENTER_LEFT" spacing="10.0">
+                    <children>
+                        <Button fx:id="btnSelecionarArquivo" mnemonicParsing="false" styleClass="btn-primary" text="Selecionar Arquivo do Grafo..." />
+                        <Label fx:id="lblCaminhoArquivo" text="Nenhum arquivo selecionado" />
+                    </children>
+                </HBox>
+                <HBox alignment="CENTER_LEFT" spacing="10.0">
+                    <children>
+                        <Label text="Representação:" />
+                        <ComboBox fx:id="comboRepresentacao" prefWidth="250.0" />
+                        <Button fx:id="btnCarregarGrafo" mnemonicParsing="false" styleClass="btn-success" text="Carregar Grafo" />
+                    </children>
+                </HBox>
+            </children>
+            <padding>
+                <Insets left="20.0" right="20.0" />
+            </padding>
+        </VBox>
+        <Separator prefWidth="200.0" />
+        <VBox prefWidth="100.0" spacing="10.0">
+            <children>
+                <HBox alignment="CENTER_LEFT" spacing="10.0">
+                    <children>
+                        <Label text="Escolha o Algoritmo:" />
+                        <ComboBox fx:id="comboAlgoritmos" prefWidth="300.0" />
+                        <Button fx:id="btnExecutar" mnemonicParsing="false" styleClass="btn-info" text="Executar" />
+                    </children>
+                </HBox>
+                <HBox fx:id="boxInputsAlgoritmo" alignment="CENTER_LEFT" managed="false" spacing="10.0" visible="false">
+                    <children>
+                        <Label fx:id="lblVerticeInicial" text="Vértice Inicial (s):" />
+                        <TextField fx:id="txtVerticeInicial" prefWidth="50.0" />
+                        <Label fx:id="lblVerticeFinal" text="Vértice Final (t):" />
+                        <TextField fx:id="txtVerticeFinal" prefWidth="50.0" />
+                    </children>
+                    <VBox.margin>
+                        <Insets />
+                    </VBox.margin>
+                    <padding>
+                        <Insets top="5.0" />
+                    </padding>
+                </HBox>
+                <Label text="Resultados:" />
+                <TextArea fx:id="txtAreaResultados" editable="false" prefHeight="200.0" prefWidth="200.0" VBox.vgrow="ALWAYS" />
+            </children>
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" />
+            </padding>
+        </VBox>
+    </children>
+    <padding>
+        <Insets top="10.0" />
+    </padding>
+</VBox>
